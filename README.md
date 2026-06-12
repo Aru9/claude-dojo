@@ -1,118 +1,92 @@
-# 🥋 Claude Dojo — Learn Claude Code in 30 Lessons
+# Claude Dojo
 
-> **New here? Start with [GETTING-STARTED.md](GETTING-STARTED.md)** — 5 minutes and you're in your first lesson.
+A 30-lesson course on [Claude Code](https://code.claude.com/docs), Anthropic's agentic coding CLI — taught by Claude itself, from inside this repo. Clone it, open Claude Code in the folder, and the repo becomes your instructor: it runs lessons one step at a time, quizzes you on what you actually did, and won't mark a day complete until you've built something real.
 
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) · Open source · Fan homage, unofficial
-A self-paced, hands-on plan to learn [Claude Code](https://code.claude.com/docs) — Anthropic's agentic coding CLI — with daily commits to track progress and build a public learning streak.
+The course covers the full arc in five phases: CLI basics and project memory, plan mode and cost control, skills and hooks and plugins, MCP servers and subagents, and finally git, CI, and a capstone. Every lesson is hands-on. There's nothing to watch and nothing to read passively — you learn the tool by using the tool, with the tool checking your work.
 
-> **Why this repo?** Committing every day keeps me accountable, builds a green GitHub graph, and creates a searchable record of what I learned.
-
-## 📅 The Plan
-
-| Phase | Days | Focus |
-|-------|------|-------|
-| 0️⃣ Baseline | 0 | Scored self-assessment (repeated Day 30) |
-| 1️⃣ Foundations | 1–7 | CLI + CLAUDE.md project memory |
-| 2️⃣ Reasoning | 8–12 | Plan Mode, thinking/effort levels, cost control |
-| 3️⃣ Extending | 13–19 | Skills, slash commands, hooks, plugins |
-| 4️⃣ Orchestration | 20–25 | MCP servers, subagents, agent teams |
-| 5️⃣ Shipping | 26–30 | Git, PRs, CI, capstone, re-assessment |
-
-## 🤖 This repo teaches itself
-
-Open Claude Code **inside this repo** and use the built-in skills:
-
-- `/daily` — runs today's lesson interactively and won't mark it done without the day's **proof artifact**
-- `/quiz` — 5-question quiz with honest grading + spaced repetition (`logs/quiz-history.md`)
-- `/review` — weekly retrospective + adversarial critique of your CLAUDE.md
-
-A GitHub Action (`daily-check.yml`) fails the build if you tick progress boxes without writing the matching log.
-
-## 🎮 Engagement layer
-
-This isn't a reading list — the repo plays back:
-- **Socratic + predict-then-verify teaching**: the repo's own `CLAUDE.md` makes Claude ask before telling and demand your prediction before every command runs (and that file doubles as your Day 3–4 worked example).
-- **XP & advancement stages** in [STATS.md](STATS.md) — Unsouled ⬜ → Copper → Iron → Jade → Truegold → Underlord 🔥, with post-course paths to Sage and Monarch. (Stage names are a fan homage to Will Wight's *Cradle* series — unofficial, names only, see STATS.md.)
-- **Boss battles**: `/boss` at each phase end — one timed, integrated practical. Claude referees and verifies; no multiple choice.
-- **Side quests**: [SIDE-QUESTS.md](SIDE-QUESTS.md), +15 XP each, including *reverse quiz* mode where Claude plays a junior dev making planted mistakes you must catch.
-
-## ⚡ ADHD-friendly by design
-
-See [ADHD-MODE.md](ADHD-MODE.md). Highlights: **binge mode** (30 days = 30 lessons; hyperfocus through them in 2 days if you want — spaced recall re-anchors to completion dates so retention still happens on schedule), the **2-minute door** (lowest possible start cost, quitting after 2 min counts as a win), **interest-driven order** within phases, **body-double mode**, optional pomodoro, and no-shame re-entry. Streaks reset; XP never does.
-
-## 🗺 Mind maps (interactive)
-
-- [mindmaps/concepts.md](mindmaps/concepts.md) — a Mermaid mind map GitHub renders right in the repo. `/review` regrows it from YOUR logs, replacing 🌱 seeds as you learn — it becomes a portrait of your understanding.
-- [mindmaps/palace.html](mindmaps/palace.html) — the mind palace as an interactive floorplan walk: click room to room, **guess before revealing** (recall-first), quiz-walk 🎲 mode for random-room drills. Open locally in any browser; keyboard-friendly; saves nothing on purpose.
-
-## 🧠 Optional memory layer
-
-Built for *remembering*, not just completing: [MEMORY.md](MEMORY.md) maps mind palace, active recall, and spaced recall onto the **stable** concepts only (mental models that survive version churn) and explicitly tells you what NOT to memorize (flags, keywords, syntax). `flashcards/stable-concepts.md` is Anki-importable. `/quiz` runs dated spaced repetition (1/3/7/14/30-day intervals) automatically. All of it optional — the plan works without it.
-
-Full day-by-day breakdown: [ROADMAP.md](ROADMAP.md)
-Progress checklist: [PROGRESS.md](PROGRESS.md)
-
-## 🔁 Daily Routine (15–60 min)
-
-1. `cd` into this repo, run `claude`, then type `/daily`
-2. Do the hands-on exercise in Claude Code
-3. Copy `logs/TEMPLATE.md` → `logs/day-XX.md` and fill it in
-4. Tick the box in [PROGRESS.md](PROGRESS.md)
-5. Commit & push:
-   ```bash
-   git add . && git commit -m "Day XX: <topic>" && git push
-   ```
-
-## 🛠 Setup
+## Quick start
 
 ```bash
-# Install Claude Code (see https://code.claude.com/docs for current instructions)
+# Install Claude Code (see https://code.claude.com/docs for current options)
 npm install -g @anthropic-ai/claude-code
 
-# Start it in any project folder
+cd claude-dojo
 claude
 ```
 
-## 📚 Resources
+Then type `/daily`. Claude runs Day 0 — a baseline self-assessment you'll repeat on Day 30 to measure the difference. That's the whole setup.
 
-Full list with star counts and a volatile-feature warning: [DOCS.md](DOCS.md)
+## How a day works
 
-<details><summary>Quick picks</summary>
+Every lesson ends the same way, and the order matters because CI checks it.
 
-- **Official docs** — https://code.claude.com/docs (start with Best Practices)
-- **luongnv89/claude-howto** — visual guide with 10 modules, self-assessment quizzes, and a learning roadmap
-- **delbaoliveira/learn-claude-code** — interactive course taught *inside* Claude Code (you build a text-adventure game)
-- **FlorianBruniaux/claude-code-ultimate-guide** — beginner → power user, diagrams, 271-question quiz
-- **wesammustafa/Claude-Code-Everything-You-Need-to-Know** — setup, hooks, MCP, multi-agent workflows
-- **Anthropic engineering blog** — "Claude Code: Best practices for agentic coding"
+Each day in [ROADMAP.md](ROADMAP.md) defines a **proof artifact** — a committed file, a working config, a log entry with real numbers in it. Something that exists and can be checked. `/daily` won't mark a day complete without it; that's the line between doing the course and reading about it.
 
-## 🗂 Repo Structure
+Once the proof exists, write the day's log: copy `logs/TEMPLATE.md` to `logs/day-XX.md` and fill it in. The "in my own words" section is the point of the exercise — paraphrasing in your own words is what makes it stick, which is why CI rejects placeholder text. Then tick the day's box in [PROGRESS.md](PROGRESS.md) — log first, tick second; a GitHub Action fails the build if ticked boxes outnumber logs. Finally, commit and push:
 
-```
-├── README.md            ← you are here
-├── GETTING-STARTED.md   ← 5-minute quick start
-├── ROADMAP.md           ← lesson-by-lesson plan
-├── PROGRESS.md          ← checkbox tracker
-├── STATS.md             ← XP, advancement stages, badges
-├── SIDE-QUESTS.md       ← optional +15 XP challenges
-├── ADHD-MODE.md         ← pacing modes (binge, 2-minute door, body double)
-├── MEMORY.md            ← optional retention techniques
-├── DOCS.md              ← canonical sources & starred repos
-├── CLAUDE.md            ← instructor persona (doubles as the Day 3–4 example)
-├── .claude/skills/      ← the built-in skills: /daily /quiz /boss /review
-├── .github/workflows/   ← CI: log-before-tick enforcement
-├── flashcards/          ← Anki-importable stable concepts
-├── mindmaps/            ← Mermaid concept map + palace.html walk
-├── logs/                ← one markdown log per day
-│   └── TEMPLATE.md
-└── projects/            ← mini-projects built along the way
+```bash
+git add . && git commit -m "Day XX: <topic>" && git push
 ```
 
----
-*Started: ____ · Target finish: ____*
+## The four skills
 
-## 🙏 Acknowledgments
+The repo ships with four skills Claude picks up automatically when you open it here:
 
-The advancement stages in this repo are a loving nod to **Will Wight** and his *Cradle* series (Hidden Gnome Publishing) — twelve books about a kid with no talent who out-works everyone anyway, which is roughly the energy a 30-day learning streak requires. This project is an unofficial fan homage: not affiliated with or endorsed by the author, names only, no text from the books. If the stage names mean nothing to you, fix that — start with *Unsouled*: https://www.willwight.com
+- `/daily` runs today's lesson interactively — one question at a time, your prediction before every command, no completion without the proof. It also honors pacing requests on the spot; see [guides/pacing.md](guides/pacing.md).
+- `/quiz` asks five questions and grades them honestly. It reads `logs/quiz-history.md` and re-tests old topics when they come due, so spaced repetition happens without you tracking anything.
+- `/boss` is a timed practical at the end of each phase. You build, Claude verifies. No multiple choice.
+- `/review` is a weekly retrospective in your own words, plus an adversarial critique of your CLAUDE.md.
 
-Thanks also to the open-source Claude Code community whose free guides shaped this roadmap (see [DOCS.md](DOCS.md)).
+## The game, briefly
+
+Verified proofs earn XP, and XP advances you through stages — from Unsouled at zero through Copper, Iron, Jade, and Truegold to Underlord on Day 30. The full rules, stage table, and badges live in [STATS.md](STATS.md). The stage names are a fan homage to Will Wight's *Cradle* series (more in the acknowledgments). If the game layer does nothing for you, ignore it — the course doesn't depend on it.
+
+## The plan
+
+| Phase | Days | Focus |
+|-------|------|-------|
+| 0 | 0 | Baseline self-assessment (repeated on Day 30) |
+| 1 | 1–7 | CLI foundations and CLAUDE.md project memory |
+| 2 | 8–12 | Plan Mode, thinking and effort levels, cost control |
+| 3 | 13–19 | Skills, slash commands, hooks, plugins |
+| 4 | 20–25 | MCP servers, subagents, agent teams |
+| 5 | 26–30 | Git, PRs, CI, capstone, re-assessment |
+
+The day-by-day breakdown, with each day's proof, is in [ROADMAP.md](ROADMAP.md).
+
+## Going further
+
+Nothing here is required — `/daily` drives, and the course works if you never open another file.
+
+- [guides/pacing.md](guides/pacing.md) — binge mode, the 2-minute door, body-double mode, pomodoro, and no-shame re-entry.
+- [guides/remembering.md](guides/remembering.md) — retention techniques mapped onto the concepts worth keeping: mind palace, active recall, spaced recall.
+- [guides/side-quests.md](guides/side-quests.md) — ten optional challenges, +15 XP each.
+- [guides/resources.md](guides/resources.md) — official docs, community courses, and a warning about which features go stale.
+
+There are also two mind maps: [mindmaps/concepts.md](mindmaps/concepts.md) is a Mermaid map that `/review` regrows from your logs, and [mindmaps/palace.html](mindmaps/palace.html) is an interactive mind-palace floorplan you can open in any browser. `flashcards/stable-concepts.md` is importable into Anki.
+
+## Repo structure
+
+```
+├── README.md            the course hub — start here
+├── ROADMAP.md           the 30 lessons, day by day
+├── PROGRESS.md          checkbox tracker
+├── STATS.md             XP, stages, badges
+├── CLAUDE.md            the instructor persona (also the Day 3–4 worked example)
+├── guides/              optional reading: pacing, remembering, side quests, resources
+├── .claude/skills/      /daily, /quiz, /boss, /review
+├── .github/workflows/   CI: log-before-tick enforcement
+├── docs/                design specs and archived material
+├── flashcards/          Anki-importable stable concepts
+├── mindmaps/            Mermaid concept map and the palace walk
+├── logs/                one markdown log per day (copy TEMPLATE.md)
+└── projects/            what you build along the way
+```
+
+## Acknowledgments
+
+The advancement stages are a nod to Will Wight's *Cradle* series (Hidden Gnome Publishing) — twelve books about a kid with no talent who out-works everyone anyway, which is roughly the energy a 30-lesson course requires. This is an unofficial fan homage: names only, no text from the books, not affiliated with or endorsed by the author. If the names mean nothing to you, start with *Unsouled*: https://www.willwight.com
+
+Thanks to the open-source Claude Code community whose free guides shaped this roadmap — credits in [guides/resources.md](guides/resources.md).
+
+MIT licensed.
