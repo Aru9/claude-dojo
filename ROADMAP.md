@@ -1,14 +1,14 @@
-# 🗺 Claude Dojo — 30-Lesson Roadmap (v2)
+# Roadmap
 
-**How this works:** every day has a topic, a hands-on exercise, and a **Proof** — a committed artifact. No proof = day not done. Run `/daily` inside Claude Code in this repo to be taught interactively, `/quiz` to be tested, `/review` at phase ends.
+Every day below has a topic, a hands-on exercise, and a proof — a committed artifact. How a day closes out (proof → log → tick → commit) is covered in the README; the short version is no proof, no completion. Run `/daily` inside Claude Code in this repo to be taught interactively, `/quiz` to be tested, and `/review` at phase ends.
 
-**The build project:** from Day 5 onward, exercises apply to ONE continuous project you build in `projects/main/` (pick something you care about: a CLI tool, a small web app, a bot). Learning features in a vacuum doesn't stick — using them to ship does.
+From Day 5 onward, exercises apply to one continuous project you build in `projects/main/` — pick something you care about: a CLI tool, a small web app, a bot. Learning features in a vacuum doesn't stick; using them to ship does.
 
-**Missed-day protocol:** 1 day — just continue. 2–4 days — one 10-min compressed catch-up. 5+ — re-quiz the last phase and repeat only weak days. Phases are gates; calendar days are suggestions. Never restart from zero.
+Missed a day? One day: just continue. Two to four: one 10-minute compressed catch-up. Five or more: re-quiz the last phase and repeat only the weak days. Phases are gates; calendar days are suggestions. Never restart from zero.
 
-**Optional memory layer:** see [MEMORY.md](MEMORY.md). Suggestions below are marked *Optional* — skip freely.
+Claude Code changes monthly. Before each phase, skim the changelog and official docs (links in [guides/resources.md](guides/resources.md)). If a day's instructions have gone stale, fix this file and commit that too — that's also learning, and STATS.md pays XP for it.
 
-**Freshness rule:** Claude Code changes monthly. Before each phase, skim the changelog / official docs (links in DOCS.md). If a day's instructions are stale, fix ROADMAP.md and commit that too — that's also learning.
+The optional memory boosts in the phase notes below are explained in [guides/remembering.md](guides/remembering.md). Skip them freely.
 
 ---
 
@@ -18,7 +18,7 @@ Install Claude Code. Clone `luongnv89/claude-howto` and run its `/self-assessmen
 
 ## Phase 1 · Days 1–7 — CLI Foundations + CLAUDE.md
 
-*Optional memory boost: after Day 4, do your first mind-palace walk (front door = CLAUDE.md, closet = context window — see MEMORY.md). These two concepts are stable and worth keeping forever.*
+*Optional memory boost: after Day 4, do your first mind-palace walk (front door = CLAUDE.md, closet = context window — see [guides/remembering.md](guides/remembering.md)). These two concepts are stable and worth keeping forever.*
 
 - **Day 1 — First session.** Run `claude` in a real repo, ask it to explain the codebase, try `/help`. **Proof:** log listing 5 commands you discovered and what they do.
 - **Day 2 — Context management.** `/clear`, `/compact`, `@file` references, piping (`cat error.log | claude`). **Proof:** log describing when you'd use each.
@@ -74,6 +74,5 @@ Install Claude Code. Clone `luongnv89/claude-howto` and run its `/self-assessmen
 ---
 
 ## After Day 30
-- Weakest area from the re-assessment → 7-day focused loop on just that.
-- Keep `/daily` habit alive on a real project: one improvement to your Claude setup per week.
-- Contribute one fix or example back to a community repo you used — teaching is the final retrieval test.
+
+Take the weakest area from your re-assessment and run a 7-day focused loop on just that. Keep the `/daily` habit alive on a real project — one improvement to your Claude setup per week. And contribute one fix or example back to a community repo you used: teaching is the final retrieval test.
