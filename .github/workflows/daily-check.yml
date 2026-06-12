@@ -1,0 +1,27 @@
+name: Daily learning check
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify-log:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify a log accompanies progress ticks
+        run: |
+          set -e
+          TICKED=$(grep -c '^- \[x\]' PROGRESS.md || true)
+          LOGS=$(ls logs/day-*.md 2>/dev/null | wc -l || true)
+          echo "Ticked days: $TICKED · Day logs: $LOGS"
+          if [ "$TICKED" -gt "$LOGS" ]; then
+            echo "::error::You ticked $TICKED days but only have $LOGS day logs. Write the log before ticking the box!"
+            exit 1
+          fi
+      - name: Reject empty template logs
+        run: |
+          if grep -rl 'Day XX' logs/day-*.md 2>/dev/null; then
+            echo "::error::Found a day log still containing template placeholders. Fill it in."
+            exit 1
+          fi
