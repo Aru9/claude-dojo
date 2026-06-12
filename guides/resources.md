@@ -20,7 +20,7 @@ Star counts are snapshots from mid-2026 and will drift. For feature behavior, al
 ## Community frameworks worth studying (don't blindly install)
 
 - obra/superpowers — agentic skills framework and dev methodology (TDD/YAGNI); in Anthropic's plugin marketplace
-- Everything Claude Code (ECC) (~163k stars) — 48 agents, 183 skills, hooks, cross-tool
+- affaan-m/everything-claude-code (ECC) (~163k stars) — 48 agents, 183 skills, hooks, cross-tool
 - hesreallyhim/awesome-claude-code (~44k stars) — the curated index; revisit monthly
 - rohitg00/awesome-claude-code-toolkit — catalog of agents, skills, commands, hooks, and MCP configs
 

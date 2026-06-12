@@ -32,6 +32,6 @@ Coming back after a gap gets you "welcome back" and the next step — never a re
 
 ## Externalize everything
 
-Working memory is expensive — spend none of it on the course itself. Where am I? The first unchecked box in [PROGRESS.md](../PROGRESS.md). What did I learn? Your logs, and the mind map `/review` grows from them. What's due for review? `/quiz` decides; you never track it. What's worth remembering forever? The flashcards and the palace walk in `mindmaps/palace.html`.
+Working memory is expensive — spend none of it on the course itself. Where am I? The first unchecked box in [PROGRESS.md](../PROGRESS.md). What did I learn? Your logs, and the mind map `/review` grows from them. What's due for review? `/quiz` decides; you never track it. What's worth remembering forever? The flashcards and the palace walk in `../mindmaps/palace.html`.
 
 XP lands the moment a proof verifies, and stage-ups are immediate. [Side quests](side-quests.md) exist for the "I don't want the next lesson, I want *something*" moments — order-free, +15 XP each.

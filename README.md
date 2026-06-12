@@ -10,6 +10,7 @@ The course covers the full arc in five phases: CLI basics and project memory, pl
 # Install Claude Code (see https://code.claude.com/docs for current options)
 npm install -g @anthropic-ai/claude-code
 
+git clone https://github.com/Aru9/claude-dojo.git
 cd claude-dojo
 claude
 ```
@@ -39,7 +40,7 @@ The repo ships with four skills Claude picks up automatically when you open it h
 
 ## The game, briefly
 
-Verified proofs earn XP, and XP advances you through stages — from Unsouled at zero through Copper, Iron, Jade, and Truegold to Underlord on Day 30. The full rules, stage table, and badges live in [STATS.md](STATS.md). The stage names are a fan homage to Will Wight's *Cradle* series (more in the acknowledgments). If the game layer does nothing for you, ignore it — the course doesn't depend on it.
+Verified proofs earn XP, and XP advances you through stages — from Unsouled at zero through Foundation, Copper, Iron, Jade, and Truegold to Underlord on Day 30. The full rules, stage table, and badges live in [STATS.md](STATS.md). The stage names are a fan homage to Will Wight's *Cradle* series (more in the acknowledgments). If the game layer does nothing for you, ignore it — the course doesn't depend on it.
 
 ## The plan
 

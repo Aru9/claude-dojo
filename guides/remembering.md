@@ -31,7 +31,7 @@ Walk through a house you know well and place each stable concept somewhere vivid
 7. **Garage with workers in separate soundproof booths** — each gets one job and can't hear the others → **Subagents** (isolated context per task)
 8. **Shipping dock** — nothing leaves without a labeled box and a signed slip → **Git workflow** (small commits, PR, review, merge)
 
-Walk this route mentally once after Phase 1, again after Phase 3, and again on Day 30. Three walks is usually enough to make it stick. The interactive version is `mindmaps/palace.html` — open it in any browser.
+Walk this route mentally once after Phase 1, again after Phase 3, and again on Day 30. Three walks is usually enough to make it stick. The interactive version is `../mindmaps/palace.html` — open it in any browser.
 
 ## Active recall
 
