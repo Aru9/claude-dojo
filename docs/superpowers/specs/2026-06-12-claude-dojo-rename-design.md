@@ -1,7 +1,7 @@
 # Claude Dojo — Rename & Documentation Design
 
 **Date:** 2026-06-12
-**Status:** Design approved "mostly, with changes" — user had NOT yet specified the changes when the session paused (folder being renamed). **First step on resume: ask what changes they wanted to this design.**
+**Status:** ✅ Implemented 2026-06-12 — user confirmed "implement as written" (no further changes). Folder renamed to `claude-dojo`, branch renamed `master` → `main` (fixes the daily-check.yml trigger mismatch), titles updated, GETTING-STARTED.md created, README tree fixed.
 
 ## Background
 

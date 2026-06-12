@@ -1,4 +1,4 @@
-# 🗺 30-Day Claude Code Roadmap (v2)
+# 🗺 Claude Dojo — 30-Lesson Roadmap (v2)
 
 **How this works:** every day has a topic, a hands-on exercise, and a **Proof** — a committed artifact. No proof = day not done. Run `/daily` inside Claude Code in this repo to be taught interactively, `/quiz` to be tested, `/review` at phase ends.
 

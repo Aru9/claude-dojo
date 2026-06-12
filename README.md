@@ -1,5 +1,6 @@
-# 🚀 Claude Code in 30 Days — Self-Teaching Repo
+# 🥋 Claude Dojo — Learn Claude Code in 30 Lessons
 
+> **New here? Start with [GETTING-STARTED.md](GETTING-STARTED.md)** — 5 minutes and you're in your first lesson.
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) · Open source · Fan homage, unofficial
 A self-paced, hands-on plan to learn [Claude Code](https://code.claude.com/docs) — Anthropic's agentic coding CLI — with daily commits to track progress and build a public learning streak.
@@ -88,12 +89,23 @@ Full list with star counts and a volatile-feature warning: [DOCS.md](DOCS.md)
 ## 🗂 Repo Structure
 
 ```
-├── README.md        ← you are here
-├── ROADMAP.md       ← day-by-day plan
-├── PROGRESS.md      ← checkbox tracker
-├── logs/            ← one markdown log per day
+├── README.md            ← you are here
+├── GETTING-STARTED.md   ← 5-minute quick start
+├── ROADMAP.md           ← lesson-by-lesson plan
+├── PROGRESS.md          ← checkbox tracker
+├── STATS.md             ← XP, advancement stages, badges
+├── SIDE-QUESTS.md       ← optional +15 XP challenges
+├── ADHD-MODE.md         ← pacing modes (binge, 2-minute door, body double)
+├── MEMORY.md            ← optional retention techniques
+├── DOCS.md              ← canonical sources & starred repos
+├── CLAUDE.md            ← instructor persona (doubles as the Day 3–4 example)
+├── .claude/skills/      ← the built-in skills: /daily /quiz /boss /review
+├── .github/workflows/   ← CI: log-before-tick enforcement
+├── flashcards/          ← Anki-importable stable concepts
+├── mindmaps/            ← Mermaid concept map + palace.html walk
+├── logs/                ← one markdown log per day
 │   └── TEMPLATE.md
-└── projects/        ← mini-projects built along the way
+└── projects/            ← mini-projects built along the way
 ```
 
 ---
