@@ -1,4 +1,4 @@
-# 🃏 Flashcards — Stable Concepts Only
+# Flashcards — Stable Concepts Only
 
 Optional. Q/A format, Anki-importable (Q on one line, A on the next, blank line between cards). Deliberately excludes anything version-dependent.
 

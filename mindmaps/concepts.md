@@ -1,4 +1,4 @@
-# 🗺 Concept Mind Map
+# Concept Mind Map
 
 GitHub renders this natively — no tools needed. `/review` regrows it from your logs as you learn, so it becomes a map of YOUR understanding, not a generic one. Branches you haven't reached yet stay as seeds 🌱.
 
