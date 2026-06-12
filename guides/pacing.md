@@ -1,42 +1,37 @@
-# ⚡ ADHD-MODE.md — Hyperfocus-Friendly Rules
+# Pacing
 
-This course bends to your brain, not the other way around. Everything here is built-in; nothing extra to configure.
+This course bends to how you actually work, not the other way around. These modes started as ADHD accommodations and turned out to be good defaults for everyone. Nothing needs configuring — every mode is built into `/daily`; you just ask for it.
 
-## 🚄 Binge mode is a feature, not cheating
+## Binge mode
 
-"30 days" really means **30 lessons**. If hyperfocus hits and you tear through a phase in an afternoon — ride it. The skills support this:
+"30 days" really means 30 lessons. If you want to tear through a phase in an afternoon, do it — `/daily` will run lesson after lesson in one sitting, and proofs are still required, so the quality gate stays up at speed.
 
-- `/daily` will happily run lesson after lesson in one sitting. Proofs are still required (quality gate stays up even at speed).
-- **The retention trick:** spaced recall anchors to *when you completed* each topic, not calendar days. Finish everything in 2 days? Fine — `/quiz` will keep pulling topics back at +1, +3, +7, +14, +30 days *after* the binge. The learning sprint can be fast; the remembering schedule can't be, and the repo handles that part so you don't have to.
-- Boss battles are the only rate limiter: one per sitting, because they're the integration test and cramming two back-to-back measures nothing.
+The catch with binging is retention, and the repo handles that for you: spaced recall anchors to when you completed each topic, not to calendar days. Finish everything in two days and `/quiz` will still pull topics back on schedule after the binge (the schedule itself is in [remembering.md](remembering.md)). The learning sprint can be fast; the remembering schedule can't be.
 
-## 🐜 The 2-minute door
+Boss battles are the one rate limit: one per sitting. They're the integration test for a whole phase, and cramming two back-to-back measures nothing.
 
-Can't start? The entry cost of any lesson is deliberately tiny: `cd repo`, type `claude`, type `/daily`. That's it — Claude drives from there, one small step at a time, never a wall of instructions. If even that feels heavy, the official micro-version of today's lesson is: *open the terminal and type `/daily`, then decide.* Quitting after 2 minutes is allowed and logged without comment.
+## The 2-minute door
 
-## 🎯 Interest-driven order
+Can't start? The entry cost of any lesson is deliberately tiny: open the terminal, type `claude`, type `/daily`. Claude drives from there, one small step at a time. If even that feels heavy, the micro-version of today's lesson is: type `/daily`, then decide. Quitting after two minutes is allowed and gets logged as a win, without commentary.
 
-Within the current phase, days are a menu, not a queue. Bored by Day 6 permissions? Ask `/daily` for any other unstarted day in the phase — it will reorder for you. The only locks are phase gates (Phase 3 needs Phase 1–2 foundations) and the boss at each gate.
+## Interest-driven order
 
-## 🧍 Body-double mode
+Within the current phase, days are a menu, not a queue. Bored by Day 6's permissions lesson? Ask `/daily` for any other unstarted day in the phase and it will reorder without comment. The only locks are phase gates — Phase 3 builds on Phases 1 and 2 — and the boss battle at each gate.
 
-Say "body double" in any session and Claude switches to quiet-coworking: it states the next micro-step, waits, acknowledges in ≤1 line, states the next. No essays, no tangents, no "great question!" — just steady forward motion with someone in the room.
+## Body-double mode
 
-## 🍅 Time-boxing (optional)
+Say "body double" in any session and Claude switches to quiet co-working: it states the next micro-step, waits, acknowledges in a line or less, and states the next. No essays, no tangents, no "great question!" — just steady forward motion with someone in the room.
 
-Ask `/daily` for "pomodoro" and it will chunk the lesson into 25-minute blocks and tell you when to stand up. Boss battles already have built-in timers — externalized time pressure is the fun kind.
+## Pomodoro
 
-## 🧯 No-shame re-entry
+Ask `/daily` for "pomodoro" and it will chunk the lesson into 25-minute blocks and tell you when to stand up. Boss battles already have timers built in — externalized time pressure is the fun kind.
 
-Already built in (see the missed-days protocol): coming back after a gap gets you "welcome back" and the next step — never a recap of what you missed, never a guilt summary. Streaks reset; XP never does. The number only goes up.
+## No-shame re-entry
 
-## 🗺 Externalize everything
+Coming back after a gap gets you "welcome back" and the next step — never a recap of what you missed, never a guilt summary. The missed-day protocol in [ROADMAP.md](../ROADMAP.md) handles the mechanics. Streaks reset; XP never does. The number only goes up.
 
-Working memory is expensive — spend none of it on the course itself:
-- **Where am I?** → PROGRESS.md (first unchecked box, always)
-- **What did I learn?** → logs/ + the auto-updated mind map in mindmaps/
-- **What's due for review?** → /quiz decides, you never track it
-- **What's worth remembering forever?** → flashcards/ + the palace walk (mindmaps/palace.html)
+## Externalize everything
 
-## Dopamine design notes
-XP lands the moment a proof verifies. Stage-ups (Copper! Iron!) are immediate. Side quests exist precisely for "I don't want the next lesson, I want *something*" moments — they're +15 XP each and order-free.
+Working memory is expensive — spend none of it on the course itself. Where am I? The first unchecked box in [PROGRESS.md](../PROGRESS.md). What did I learn? Your logs, and the mind map `/review` grows from them. What's due for review? `/quiz` decides; you never track it. What's worth remembering forever? The flashcards and the palace walk in `mindmaps/palace.html`.
+
+XP lands the moment a proof verifies, and stage-ups are immediate. [Side quests](side-quests.md) exist for the "I don't want the next lesson, I want *something*" moments — order-free, +15 XP each.
