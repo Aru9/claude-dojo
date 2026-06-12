@@ -1,4 +1,4 @@
-# 🎮 STATS
+# Stats
 
 > Updated by `/daily`, `/quiz`, and `/boss`. Hand-editing is cheating yourself, but hey, it's your repo.
 
@@ -7,7 +7,8 @@
 **Streak:** 0 · **Longest:** 0
 
 ## Advancement stages
-*Level names inspired by the Cradle series by Will Wight (Hidden Gnome Publishing). This is an unofficial fan homage — not affiliated with or endorsed by the author. Names only; no text from the books is reproduced.*
+
+Stage names are a fan homage to the Cradle series by Will Wight (Hidden Gnome Publishing) — unofficial, not affiliated with or endorsed by the author. Names only; no text from the books is reproduced.
 
 | XP | Stage | You can now… |
 |----|-------|--------------|
@@ -19,7 +20,10 @@
 | 700 | 🟡 Truegold | …command constructs — subagents and tools working in parallel (Phase 4). |
 | 1000 | 🔥 Underlord | …ship end-to-end; you know what you actually want from the tool (Day 30). |
 
-### Beyond the course (post-Day 30 mastery, self-awarded honestly)
+### Beyond the course
+
+Post-Day-30 stages, self-awarded honestly.
+
 | Stage | Earned by |
 |-------|-----------|
 | 🟣 Overlord | 30 more days of `/daily` habit on a real project |
@@ -28,6 +32,7 @@
 | 👑 Monarch | Someone forked YOUR learning repo and finished it |
 
 ## XP rules
+
 - Daily proof verified: **+20**
 - Quiz: **+5 per point** (max 25)
 - Boss battle won: **+50** (first try) / +30 (retry)
@@ -35,7 +40,8 @@
 - Spaced-review question answered correctly when due: **+5**
 - Fixing stale ROADMAP content against current docs: **+10** (you're maintaining the course now)
 
-## 🏅 Badges
+## Badges
+
 - [ ] 🗺 **Cartographer** — corrected the roadmap when docs changed
 - [ ] 🔥 **Unbroken** — 7-day streak
 - [ ] 🧠 **Palace Keeper** — completed all 3 mind-palace walks (optional path)
